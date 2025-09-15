@@ -1,0 +1,40 @@
+# 이진 파일
+.vs/
+Binaries/
+Build/
+DerivedDataCache/
+Intermediate/
+Saved/
+.vscode/
+
+# 에디터 및 빌드 관련 파일
+*.VC.db
+*.sln
+*.vcxproj*
+*.sdf
+*.opensdf
+*.suo
+*.user
+*.assetlog
+*.build.cs
+*.hotreload
+*.uproject.bak
+*.uproject.tmp
+*.uproject.orig
+*.d.ts
+.DS_Store
+
+Content/MedievalDungeon
+# 콘텐츠 관련 파일 (필요시 추가)
+# Game/
+# Plugins/
+# Source/
+
+# 로그, 캐시 등
+*/Logs/
+*/Cache/
+*/_Temp/
+
+# 운영체제 관련 파일
+.idea/
+.Rider/
